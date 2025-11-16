@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTS semester3</title>
+    <script src = "https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-white min-h-screen">
+        <div class="grid md:grid-cols-2 gap-0 bg-white rounded-2xl shadow-2xl overflow-hidden"> 
+            <img src="https://i.pinimg.com/736x/69/ad/89/69ad893bcaf0502b3dd977c3112ec89e.jpg">
+            <div class="p-12 flex flex-col justify-center">
+                <h1 class="text-4xl font-bold text-gray-800 text-center mb-8 mt-0">Welcome Back!</h1>
+                <form id="formLogin" class="grid gap-4">
+                    <input type="text" id="email" placeholder="Email Address" class="border p-2 rounded w-full"/>
+                    <input type="password" id="password" placeholder="Password" class="border p-2 rounded w-full"/>
+                </form>
+
+                <div class="text-right mt-4">
+                    <a href="#" class="text-black-50 hover:text-gray-400 text-sm">Forget Password?</a>
+                </div>
+                <button onclick="login()"
+                    class="bg-white text-black border p-2 rounded hover:bg-gray-400 mt-4">Login</button>
+                <p id="error" class="text-red-500 text-center mt-4 hidden"></p>
+
+                <div class="relative my-6 ">
+                    <div class="absolute inset-0 flex items-center">
+                        <div class="w-full border-t border-gray-300"></div>
+                    </div>
+                    <div class="relative flex justify-center text-sm">
+                        <span class="px-4 bg-white text-gray-500">Or</span>
+                    </div>
+                </div>
+
+                <div class="flex justify-between gap-4 mb-7">
+                    <button class="flex items-center justify-center gap-2 bg-white text-black border p-3 rounded w-3/5 hover:bg-gray-300">
+                            <svg width="23" height="23" viewBox="0 0 48 48">
+                                <path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3A12 12 0 0 1 12 24a12 12 0 0 1 20.5-8.5l5.7-5.7A20 20 0 1 0 24 44c10.4 0 19-8.1 19-18 0-1.1-.1-2.2-.4-3.5z"/>
+                                <path fill="#FF3D00" d="M6.3 14.7l6.6 4.8A12 12 0 0 1 24 12c3.3 0 6.3 1.3 8.5 3.5l5.7-5.7A20 20 0 0 0 4 24c0 3.1.7 6 1.9 8.6l6.4-4.9A12 12 0 0 1 6.3 14.7z"/>
+                                <path fill="#4CAF50" d="M24 44a20 20 0 0 0 19-18h-8a12 12 0 0 1-20.5 8.5l-6.4 4.9A20 20 0 0 0 24 44z"/>
+                                <path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3a12 12 0 0 1-4 6.5l6.4 4.9A20 20 0 0 0 44 24c0-1.1-.1-2.2-.4-3.5z"/>
+                            </svg>
+                            Google
+                    </button>
+
+                    <button class="flex items-center justify-center gap-2 bg-white text-black border p-3 rounded w-3/5 hover:bg-gray-300">
+                            <svg width="23" height="23" viewBox="0 0 24 24" fill="#1877F2">
+                                <path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2v-3h2v-2c0-2 1.2-3 3-3h2v3h-1c-1 0-1 .5-1 1v1h2.7l-.4 3H15v7A10 10 0 0 0 22 12"/>
+                            </svg>
+                            Facebook
+                    </button>  
+                </div>
+
+                <p class="text-center text-sm">
+                    Don't have an account?
+                    <a href="#" class="hover:text-gray-400 ">Sign Up</a>
+                </p>
+                
+            </div>
+        </div>   
+    </div>  
+    <script src="./script.js"></script>
+</body>
+</html>
